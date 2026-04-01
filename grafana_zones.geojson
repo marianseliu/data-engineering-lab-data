@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "zone_id": "Z-NW", "name": "North-West Lviv" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [ [ [ 23.910051, 49.908745 ], [ 23.910051, 49.831829 ], [ 24.032015, 49.831829 ], [ 24.032015, 49.908745 ], [ 23.910051, 49.908745 ] ] ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": "Z-NE", "name": "North-East Lviv" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [ [ [ 24.032015, 49.908745 ], [ 24.032015, 49.831829 ], [ 24.153979, 49.831829 ], [ 24.153979, 49.908745 ], [ 24.032015, 49.908745 ] ] ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": "Z-SW", "name": "South-West Lviv" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [ [ [ 23.910051, 49.831829 ], [ 23.910051, 49.754913 ], [ 24.032015, 49.754913 ], [ 24.032015, 49.831829 ], [ 23.910051, 49.831829 ] ] ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone_id": "Z-SE", "name": "South-East Lviv" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [ [ [ 24.032015, 49.831829 ], [ 24.032015, 49.754913 ], [ 24.153979, 49.754913 ], [ 24.153979, 49.831829 ], [ 24.032015, 49.831829 ] ] ]
+      }
+    }
+  ]
+}
